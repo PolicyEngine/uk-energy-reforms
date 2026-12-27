@@ -7,12 +7,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint --ext .js,.jsx,.ts,.tsx .",
     "test": "bun test src"
   },
   "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-is": "^18.3.1",
     "recharts": "^3.8.0"
   },
@@ -20,8 +20,8 @@
     "@policyengine/design-system": "^0.3.0",
     "autoprefixer": "^10.4.27",
     "eslint": "8",
-    "eslint-config-next": "14",
-    "next": "^14.2",
+    "eslint-config-next": "14.2.35",
+    "next": "^16.5.3",
     "postcss": "^8.5.8",
     "tailwindcss": "^3.4"
   }
