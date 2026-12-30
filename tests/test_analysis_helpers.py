@@ -469,3 +469,35 @@ def test_take_up_scales_households_eligible_through_the_income_test():
     assert three_quarters["rel_pov_ahc_change_k"] == 0
     partial = Run("test", 2026, {}, frame, take_up=0.5)
     assert analysis.take_up_sensitivity(partial, frame) == []
+
+
+@pytest.mark.parametrize(
+    "year, option, microcosm, efrs",
+    [
+        (2026, "rf_flat", "175 GBP", "175 GBP"),
+        (2026, "rf_flat_bill_share", "13.14%", "15.38%"),
+        (2026, "rf_flat_budget_2bn", "167.35 GBP", "152.55 GBP"),
+        (2027, "rf_flat_budget_2bn", "171.19 GBP", "155.09 GBP"),
+    ],
+)
+def test_flat_description(year, option, microcosm, efrs):
+    import json
+    from pathlib import Path
+
+    from uk_energy_reforms.report import markdown
+
+    root = Path(__file__).resolve().parents[1]
+    folder = root / "analyses" / "rf-billing-me-softly" / f"results-{year}"
+    results = json.loads((folder / "results.json").read_text())
+    description = next(
+        line
+        for line in markdown(results, year).splitlines()
+        if line.startswith(f"**{option}**: ")
+    )
+    assert "below 24,000 GBP or passported" in description
+    if option == "rf_flat":
+        assert "175 GBP per household" in description
+    else:
+        assert f"`microcosm_national`: {microcosm}" in description
+        assert f"`efrs_1573`: {efrs}" in description
+        assert "175 GBP" not in description

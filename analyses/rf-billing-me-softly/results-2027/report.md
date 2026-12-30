@@ -15,11 +15,11 @@ A dash marks a poverty change resting on fewer than 10 survey records crossing t
 - `microcosm_national`: cost GBP 2.04bn; 11.68m recipients (40.7% of GB households), average GBP 175; passported 26.3%, income test 33.5%; relative AHC poverty -231k people (-66k children).
 - `efrs_1573`: cost GBP 2.26bn; 12.90m recipients (41.9% of GB households), average GBP 175; passported 25.9%, income test 36.9%; relative AHC poverty -135k people (-31k children).
 
-**rf_flat_bill_share**: RF flat option: 175 GBP per household below 24,000 GBP or passported.
+**rf_flat_bill_share**: RF flat option for households below 24,000 GBP or passported. `microcosm_national`: 13.10% off the bill. `efrs_1573`: 15.53% off the bill.
 - `microcosm_national`: cost GBP 2.04bn; 11.68m recipients (40.7% of GB households), average GBP 175; passported 26.3%, income test 33.5%; relative AHC poverty -171k people (-43k children).
 - `efrs_1573`: cost GBP 2.26bn; 11.87m recipients (38.6% of GB households), average GBP 190; passported 25.9%, income test 36.9%; relative AHC poverty -106k people (– children).
 
-**rf_flat_budget_2bn**: RF flat option: 175 GBP per household below 24,000 GBP or passported.
+**rf_flat_budget_2bn**: RF flat option for households below 24,000 GBP or passported. `microcosm_national`: 171.19 GBP. `efrs_1573`: 155.09 GBP.
 - `microcosm_national`: cost GBP 2.00bn; 11.68m recipients (40.7% of GB households), average GBP 171; passported 26.3%, income test 33.5%; relative AHC poverty -231k people (-66k children).
 - `efrs_1573`: cost GBP 2.00bn; 12.90m recipients (41.9% of GB households), average GBP 155; passported 25.9%, income test 36.9%; relative AHC poverty -128k people (-29k children).
 
@@ -27,11 +27,11 @@ A dash marks a poverty change resting on fewer than 10 survey records crossing t
 - `microcosm_national`: cost GBP 2.33bn; 11.68m recipients (40.7% of GB households), average GBP 199; passported 26.3%, income test 33.5%; relative AHC poverty -231k people (-66k children).
 - `efrs_1573`: cost GBP 2.51bn; 12.90m recipients (41.9% of GB households), average GBP 195; passported 25.9%, income test 36.9%; relative AHC poverty -142k people (-39k children).
 
-**rf_tiered_bill_share**: RF tiered option: 220 GBP below 18,000 GBP (and passported), 85 GBP from 18,000 GBP to 24,000 GBP.
+**rf_tiered_bill_share**: RF tiered option. `microcosm_national`: 16.37% off the bill below 18,000 GBP (and passported), 6.59% off the bill from 18,000 GBP to 24,000 GBP. `efrs_1573`: 22.74% off the bill below 18,000 GBP (and passported), 4.69% off the bill from 18,000 GBP to 24,000 GBP.
 - `microcosm_national`: cost GBP 2.33bn; 11.68m recipients (40.7% of GB households), average GBP 199; passported 26.3%, income test 33.5%; relative AHC poverty -194k people (-53k children).
 - `efrs_1573`: cost GBP 2.51bn; 11.87m recipients (38.6% of GB households), average GBP 211; passported 25.9%, income test 36.9%; relative AHC poverty -116k people (-29k children).
 
-**rf_tiered_budget_2bn**: RF tiered option: 220 GBP below 18,000 GBP (and passported), 85 GBP from 18,000 GBP to 24,000 GBP.
+**rf_tiered_budget_2bn**: RF tiered option. `microcosm_national`: 189.25 GBP below 18,000 GBP (and passported), 73.12 GBP from 18,000 GBP to 24,000 GBP. `efrs_1573`: 175.38 GBP below 18,000 GBP (and passported), 67.76 GBP from 18,000 GBP to 24,000 GBP.
 - `microcosm_national`: cost GBP 2.00bn; 11.68m recipients (40.7% of GB households), average GBP 171; passported 26.3%, income test 33.5%; relative AHC poverty -225k people (-66k children).
 - `efrs_1573`: cost GBP 2.00bn; 12.90m recipients (41.9% of GB households), average GBP 155; passported 25.9%, income test 36.9%; relative AHC poverty -118k people (-31k children).
 
@@ -39,11 +39,11 @@ A dash marks a poverty change resting on fewer than 10 survey records crossing t
 - `microcosm_national`: cost GBP 1.94bn; 11.68m recipients (40.7% of GB households), average GBP 166; passported 26.3%, income test 33.5%; relative AHC poverty -194k people (-48k children).
 - `efrs_1573`: cost GBP 2.24bn; 12.90m recipients (41.9% of GB households), average GBP 174; passported 25.9%, income test 36.9%; relative AHC poverty -104k people (– children).
 
-**rf_tiered_own_income_bill_share**: RF tiered option with passported households tiered on their own income (85 GBP floor).
+**rf_tiered_own_income_bill_share**: RF tiered option with passported households tiered on their own income. `microcosm_national`: 17.61% off the bill below 18,000 GBP, 5.81% off the bill from 18,000 GBP to 24,000 GBP (also the floor for passported households). `efrs_1573`: 20.34% off the bill below 18,000 GBP, 7.00% off the bill from 18,000 GBP to 24,000 GBP (also the floor for passported households).
 - `microcosm_national`: cost GBP 1.94bn; 11.68m recipients (40.7% of GB households), average GBP 166; passported 26.3%, income test 33.5%; relative AHC poverty -183k people (-49k children).
 - `efrs_1573`: cost GBP 2.24bn; 11.87m recipients (38.6% of GB households), average GBP 189; passported 25.9%, income test 36.9%; relative AHC poverty -52k people (– children).
 
-**rf_tiered_own_income_budget_2bn**: RF tiered option with passported households tiered on their own income (85 GBP floor).
+**rf_tiered_own_income_budget_2bn**: RF tiered option with passported households tiered on their own income. `microcosm_national`: 227.04 GBP below 18,000 GBP, 87.72 GBP from 18,000 GBP to 24,000 GBP (also the floor for passported households). `efrs_1573`: 196.00 GBP below 18,000 GBP, 75.73 GBP from 18,000 GBP to 24,000 GBP (also the floor for passported households).
 - `microcosm_national`: cost GBP 2.00bn; 11.68m recipients (40.7% of GB households), average GBP 171; passported 26.3%, income test 33.5%; relative AHC poverty -199k people (-50k children).
 - `efrs_1573`: cost GBP 2.00bn; 12.90m recipients (41.9% of GB households), average GBP 155; passported 25.9%, income test 36.9%; relative AHC poverty -90k people (– children).
 
@@ -51,11 +51,11 @@ A dash marks a poverty change resting on fewer than 10 survey records crossing t
 - `microcosm_national`: cost GBP 1.87bn; 10.67m recipients (37.2% of GB households), average GBP 175; passported 26.3%, income test 31.8%; relative AHC poverty -246k people (-66k children).
 - `efrs_1573`: cost GBP 2.05bn; 11.69m recipients (38.0% of GB households), average GBP 175; passported 25.9%, income test 34.1%; relative AHC poverty -119k people (-31k children).
 
-**rf_household_income_bill_share**: RF comparator: 175 GBP per household with equivalised household income below 30,000 GBP, or passported.
+**rf_household_income_bill_share**: RF comparator for households with equivalised household income below 30,000 GBP, or passported. `microcosm_national`: 12.99% off the bill. `efrs_1573`: 16.05% off the bill.
 - `microcosm_national`: cost GBP 1.87bn; 10.67m recipients (37.2% of GB households), average GBP 175; passported 26.3%, income test 31.8%; relative AHC poverty -192k people (-47k children).
 - `efrs_1573`: cost GBP 2.05bn; 10.68m recipients (34.7% of GB households), average GBP 191; passported 25.9%, income test 34.1%; relative AHC poverty -98k people (– children).
 
-**rf_household_income_budget_2bn**: RF comparator: 175 GBP per household with equivalised household income below 30,000 GBP, or passported.
+**rf_household_income_budget_2bn**: RF comparator for households with equivalised household income below 30,000 GBP, or passported. `microcosm_national`: 187.37 GBP. `efrs_1573`: 171.12 GBP.
 - `microcosm_national`: cost GBP 2.00bn; 10.67m recipients (37.2% of GB households), average GBP 187; passported 26.3%, income test 31.8%; relative AHC poverty -249k people (-66k children).
 - `efrs_1573`: cost GBP 2.00bn; 11.69m recipients (38.0% of GB households), average GBP 171; passported 25.9%, income test 34.1%; relative AHC poverty -119k people (-31k children).
 
@@ -63,11 +63,11 @@ A dash marks a poverty change resting on fewer than 10 survey records crossing t
 - `microcosm_national`: cost GBP 1.32bn; 7.55m recipients (26.3% of GB households), average GBP 175; passported 26.3%, income test 0.0%; relative AHC poverty -188k people (-61k children).
 - `efrs_1573`: cost GBP 1.40bn; 7.98m recipients (25.9% of GB households), average GBP 175; passported 25.9%, income test 0.0%; relative AHC poverty -87k people (-31k children).
 
-**passport_only_bill_share**: Passporting only (no income test), 175 GBP per household.
+**passport_only_bill_share**: Passporting only (no income test). `microcosm_national`: 12.76% off the bill. `efrs_1573`: 25.04% off the bill.
 - `microcosm_national`: cost GBP 1.32bn; 7.55m recipients (26.3% of GB households), average GBP 175; passported 26.3%, income test 0.0%; relative AHC poverty -129k people (-39k children).
 - `efrs_1573`: cost GBP 1.40bn; 7.07m recipients (23.0% of GB households), average GBP 198; passported 25.9%, income test 0.0%; relative AHC poverty -69k people (– children).
 
-**passport_only_budget_2bn**: Passporting only (no income test), 175 GBP per household.
+**passport_only_budget_2bn**: Passporting only (no income test). `microcosm_national`: 264.87 GBP. `efrs_1573`: 250.63 GBP.
 - `microcosm_national`: cost GBP 2.00bn; 7.55m recipients (26.3% of GB households), average GBP 265; passported 26.3%, income test 0.0%; relative AHC poverty -207k people (-65k children).
 - `efrs_1573`: cost GBP 2.00bn; 7.98m recipients (25.9% of GB households), average GBP 251; passported 25.9%, income test 0.0%; relative AHC poverty -110k people (-39k children).
 
