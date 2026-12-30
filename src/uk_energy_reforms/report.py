@@ -224,6 +224,42 @@ def _group(g: dict, base: str, cost: bool = False) -> str:
     return text + f"; ESS {g['ess']:.0f})"
 
 
+def _description(name: str, by_dataset: dict) -> str:
+    base = name.removesuffix("_bill_share").split("_budget_")[0]
+    if base == name or base not in DESCRIPTIONS:
+        return DESCRIPTIONS.get(name, name)
+
+    eligibility = {
+        "rf_flat": "RF flat option for households below 24,000 GBP or passported",
+        "rf_household_income": (
+            "RF comparator for households with equivalised household income below "
+            "30,000 GBP, or passported"
+        ),
+        "passport_only": "Passporting only (no income test)",
+        "rf_tiered": "RF tiered option",
+        "rf_tiered_own_income": (
+            "RF tiered option with passported households tiered on their own income"
+        ),
+    }
+    payments = []
+    for dataset, result in by_dataset.items():
+        schedule = result["schedule"]
+        if schedule["bill_share"]:
+            high, low = (f"{rate:.2%} off the bill" for rate in schedule["rates"][:2])
+        else:
+            high, low = (f"{amount:.2f} GBP" for amount in schedule["amounts"][:2])
+        payment = high
+        if base.startswith("rf_tiered"):
+            payment = f"{high} below 18,000 GBP"
+            if base == "rf_tiered":
+                payment += " (and passported)"
+            payment += f", {low} from 18,000 GBP to 24,000 GBP"
+            if base == "rf_tiered_own_income":
+                payment += " (also the floor for passported households)"
+        payments.append(f"`{dataset}`: {payment}")
+    return f"{eligibility[base]}. " + ". ".join(payments)
+
+
 def markdown(results: dict, year: int) -> str:
     lines = [
         "# Targeted energy discount: results receipt",
@@ -263,8 +299,7 @@ def markdown(results: dict, year: int) -> str:
     ]
     lines += ["", "## Headlines", ""]
     for name, by_dataset in results.items():
-        base = name.split("_bill_share")[0].split("_budget")[0]
-        lines.append(f"**{name}**: {DESCRIPTIONS.get(base, name)}.")
+        lines.append(f"**{name}**: {_description(name, by_dataset)}.")
         for dataset, r in by_dataset.items():
             h = r["headline"]
             rel = next(
